@@ -1,0 +1,10 @@
+#EXTM3U
+
+#EXTINF:-1, Albanian TV Channel 1
+http://example.com/albanian-tv-channel-1
+
+#EXTINF:-1, Albanian TV Channel 2
+http://example.com/albanian-tv-channel-2
+
+#EXTINF:-1, Albanian TV Channel 3
+http://example.com/albanian-tv-channel-3
